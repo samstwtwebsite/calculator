@@ -1,0 +1,135 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    position: relative;
+    height: 100vh;
+}
+
+.container{
+    background-color: black;
+    box-sizing: border-box;
+    display: grid;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border: 1px solid white;
+    border-radius: 35px;
+    height: 720px;
+    width: 370px;
+    padding: 10px;
+    overflow-x: auto;
+    border: 1px solid rgb(116, 104, 104);
+}
+
+.header{
+    display: flex;
+}
+
+input{
+    background: transparent;
+   border: none;
+   width: 340px;
+   height: 70px;
+   position: relative;
+   top: 2rem;
+   display: block;
+   margin-left: 0.5rem;
+   color: white;
+   text-align: end;
+   font-size: 40px;
+   letter-spacing: 3px;
+}
+
+button{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: none;
+    font-size: 30px;
+}
+.buttons{
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(4,1fr);
+    position: relative;
+    bottom: 1.7rem;
+}
+
+.grey{
+    background: rgb(197, 197, 197);
+    color: black;
+}
+
+.ash{
+    background: grey;
+    color: white;
+    
+}
+
+.orange{
+    background-color: orange;
+    color: white;
+}
+
+i{
+    color: white;
+}
+
+.header{
+    display: flex;
+    margin-top: 7px;
+}
+
+#sidebar{
+   position: relative;
+    left: 60px;
+    top: 7px;
+}
+
+
+.dynamic_island{
+    height: 30px;
+    width: 130px;
+    background-color: black;
+    border-radius: 20px;
+    position: relative;
+    left: 40px;
+    box-shadow: -3px -3px 20px rgb(69, 69, 69);
+}
+
+.camera{
+    height: 13px;
+    width: 13px;
+    background-color: rgb(70, 66, 66);
+    margin-top: 7px;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+
+.swipe{
+    height: 6px;
+    width: 160px;
+    position: relative;
+    bottom: -2rem;
+    left: 85px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+span{
+    color: white;
+}
+
+span{
+   position: relative;
+   top: 7px;
+   left: 10px;
+}
+
+.backspace{
+    color: black;
+}
